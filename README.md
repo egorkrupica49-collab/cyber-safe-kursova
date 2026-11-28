@@ -29,7 +29,7 @@ PHP 8.2+, Laravel 12, Blade, Tailwind CSS 4 (через Vite), JavaScript, MySQL
    ```
 3. Відкрийте PowerShell у папці проєкту та виконайте:
    ```
-   .\setup.ps1
+   powershell -ExecutionPolicy Bypass -File .\setup.ps1
    ```
    Скрипт створить `.env`, встановить залежності, виконає міграції з тестовими даними,
    створить посилання на сховище зображень і збере ресурси Tailwind.
